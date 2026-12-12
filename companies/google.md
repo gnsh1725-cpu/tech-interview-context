@@ -1,0 +1,39 @@
+# Google
+
+## Levels
+| Level | Band | Typical scope |
+|---|---|---|
+| L3 | Entry | Defined tasks, close guidance |
+| L4 | Mid | Features independently |
+| L5 | Senior | Systems, ambiguous problems, mentors others |
+| L6 | Staff | Multi-team technical direction |
+| L7+ | Principal+ | Org/company-level direction |
+
+## The loop
+Typically 4–5 onsite/virtual rounds, ~45 min each: 2–3 coding,
+1 system design (L5+; lighter design discussion at L4),
+1 behavioral ("Googleyness & Leadership"). Team matching happens
+after the loop, so interviewers judge general ability, not team fit.
+
+## Rounds
+### Coding
+One substantial problem per round, plain editor, no execution.
+Clarifying questions and complexity analysis are scored, not optional.
+Follow-ups usually tighten constraints or scale the input.
+### System design
+Open-ended product/system prompt. Requirements first, estimates,
+high-level design, then deep dive on one component. L5 expects the
+candidate to drive; L6 expects cross-system and org considerations.
+### Behavioral
+Stories about collaboration, ambiguity, and impact. Probes go deep
+on the candidate's personal role versus the team's.
+
+## Signals weighted most
+General cognitive ability (structured problem-solving), coding
+correctness + clarity, role-related knowledge (design depth at L5+),
+leadership/Googleyness.
+
+## Interviewer notes
+Stay neutral and Socratic. Push on complexity and edge cases.
+A correct-but-unexplained solution scores below a slightly imperfect
+one the candidate reasoned through out loud.

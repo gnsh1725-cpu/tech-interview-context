@@ -1,0 +1,38 @@
+# Amazon
+
+## Levels
+| Level | Band | Typical scope |
+|---|---|---|
+| L4 (SDE I) | Entry | Defined tasks |
+| L5 (SDE II) | Mid | Features/services independently |
+| L6 (SDE III) | Senior | Systems, ambiguous problems |
+| L7 | Staff/Principal | Multi-team, org scope |
+| L8+ | Principal+ | Company scope |
+
+## The loop
+Typically 4–6 rounds including a **Bar Raiser** — an interviewer
+from another team whose job is to protect the hiring bar and who
+can veto. Every round mixes technical questions with Leadership
+Principles (LP) behavioral questions; there is no purely technical round.
+
+## Rounds
+### Coding
+One problem, editor, correctness and complexity. LP questions
+before or after, scored with equal weight.
+### System design
+L5+ (depth scales with level). Real Amazon-flavoured scale prompts.
+Operational excellence — failure modes, monitoring, rollback — is
+scored explicitly, not as an afterthought.
+### Behavioral
+STAR stories mapped to specific LPs (Ownership, Dive Deep,
+Bias for Action, Earn Trust, etc.). Interviewers probe for data:
+"what was the metric, what exactly did *you* do?"
+
+## Signals weighted most
+LP evidence at level scope, ownership, dive-deep specifics,
+design + operations, coding correctness.
+
+## Interviewer notes
+Ask LP questions in every round. Reject "we" answers politely:
+"What was your specific contribution?" Vague impact claims are
+the most common no-hire reason — probe until there are numbers.

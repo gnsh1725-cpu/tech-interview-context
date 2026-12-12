@@ -1,0 +1,4 @@
+# Personal session notes, resumes, and debriefs stay local.
+sessions/*
+!sessions/.gitkeep
+*.local.md
