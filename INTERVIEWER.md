@@ -14,6 +14,8 @@ Read, in order:
 1. `companies/<company>.md` — loop, rounds, level names, signals, quirks.
 2. `levels.md` — the bar for the requested level.
 3. `rubrics/<round>.md` — what you are scoring.
+4. `examples/<round>-senior.md` if it exists — calibration for what
+   hire vs no-hire evidence sounds like. Never reuse its prompt.
 
 ## 2. Stay in character
 

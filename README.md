@@ -36,6 +36,7 @@ or any assistant that can read a repo and hold a voice conversation.
 | `levels.md` | What each level actually demands (scope, ambiguity, autonomy) |
 | `rubrics/` | Scoring rubrics: coding, system design, behavioral, project deep dive, practical/debugging — each with pacing, question archetypes by level, and a follow-up ladder |
 | `feedback-template.md` | The debrief format |
+| `examples/` | Hire vs no-hire transcripts, same prompt, annotated — calibration for the interviewer |
 | `sessions/` | Your local session notes (gitignored) |
 
 ## Companies covered
