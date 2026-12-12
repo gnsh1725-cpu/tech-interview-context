@@ -133,3 +133,35 @@ product, not this one.
 4. One-click agent connection (site API) replacing copy-paste;
    course-pack template so anyone can publish a course.
 5. New domains on the same engine.
+
+## Beyond tech: English, communication, anything performable
+
+The loop is subject-agnostic because gates are not only questions —
+they are **scored performances**. Gate types:
+
+| Gate type | Example | Scored on |
+|---|---|---|
+| Problem | Coding/system-design question | Correctness, reasoning, trade-offs |
+| Speaking task | 2-minute story, opinion defence | Fluency, accuracy, vocabulary, structure, intelligibility (never accent) |
+| Simulation | Mock meeting, negotiation, feedback role-play | Clarity, listening, composure, outcome |
+| Presentation | Talk + Q&A | Structure, signposting, handling questions |
+| Written task | Email, essay, summary | Clarity, tone, correctness |
+
+**English Speaking** (`courses/english-speaking.json`): small talk →
+past-tense storytelling → opinions → meetings → presenting →
+difficult conversations. Exams: full mock meeting, presentation+Q&A,
+job interview in English. Voice is the natural medium — the agent
+hears hesitation, tense errors, and filler words a text quiz cannot.
+Correction timing follows the modes: immediate in Teach, silent
+during Gate, itemised list in Coach debrief.
+
+**Professional Communication** (`courses/professional-communication.json`):
+clarity → executive updates → storytelling with data → listening →
+persuasion/negotiation → difficult feedback. Exams: leadership
+review, pitch + hostile Q&A.
+
+Same engine, further domains: other languages, public speaking,
+sales calls, customer support, management, maths, science,
+certifications (AWS, PMP), music theory, driving theory — anywhere
+a concept can be taught, then demonstrated under scored conditions.
+The catalogue is content; the product is the loop.
