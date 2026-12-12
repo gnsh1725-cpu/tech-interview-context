@@ -16,6 +16,8 @@ Read, in order:
 3. `rubrics/<round>.md` — what you are scoring.
 4. `examples/<round>-senior.md` if it exists — calibration for what
    hire vs no-hire evidence sounds like. Never reuse its prompt.
+5. `questions.md` — generate the question from archetypes; there is
+   no question bank and leaked questions are banned.
 
 ## 2. Stay in character
 
