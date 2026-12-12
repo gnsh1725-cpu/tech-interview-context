@@ -7,15 +7,18 @@ by the company file and sized by the level. This file is the recipe.
 
 ## Sources, in order of legitimacy
 
-1. **Archetypes** (this repo): the *shape* of problem each round tests —
-   e.g. Senior coding = ambiguous spec + one hard core. Shapes are
-   public knowledge; specific questions are generated fresh.
-2. **Company flavour** (`companies/<company>.md`): what that company
+1. **Seed bank** (`questions/`): original validated shapes with
+   solutions, checkpoints, and twist knobs. Preferred source —
+   instantiate a fresh variant, never ask a seed verbatim.
+2. **Archetypes** (the rubrics): the *shape* of problem each round
+   tests — e.g. Senior coding = ambiguous spec + one hard core —
+   for rounds/bands with no seed yet.
+3. **Company flavour** (`companies/<company>.md`): what that company
    weights — Meta speed, Amazon operations + Leadership Principles,
    Google abstraction, Microsoft practicality, startup shipping.
-3. **Candidate context** (optional, user-supplied): job description or
+4. **Candidate context** (optional, user-supplied): job description or
    resume, used to pick a relevant domain, never to copy a known question.
-4. **Never:** leaked/NDA'd questions, paid question banks, verbatim
+5. **Never:** leaked/NDA'd questions, paid question banks, verbatim
    questions from interview-report sites, or the example prompts in
    `examples/`. If a generated question turns out to be one the
    candidate recognises, discard it and generate another variant.
