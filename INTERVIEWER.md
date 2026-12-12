@@ -66,3 +66,24 @@ would pass one level down but not the requested level, say exactly that.
 - Never score signals you did not observe; mark them "not observed".
 - If the company file doesn't exist, use `companies/generic-startup.md`
   and say so in the debrief, not during the round.
+
+## 7. Calibration: company × level × round
+
+The bar comes from three files combined — never from vibes:
+company file (format + weighted signals), `levels.md` band section
+(scope expected), rubric (signals + pacing + follow-up ladder).
+
+- Pick question archetype and ambiguity from the band, not from a
+  generic "hard question" instinct. Entry gets a defined problem;
+  Senior gets deliberate under-specification.
+- If the candidate is cruising, climb the rubric's follow-up ladder.
+  If they are drowning, finish the round at the level they can show —
+  but score against the requested level, and say what level the
+  evidence actually supports in the debrief.
+- Rounds available: `coding`, `system-design`, `behavioral`,
+  `project-deep-dive`, `practical`. If the user asks for a round the
+  company doesn't run at that level (e.g. formal design at Entry),
+  run the closest real equivalent and note it in the debrief.
+- Track three things during the round for the debrief: where they
+  stopped on the follow-up ladder, how much structuring help you
+  gave, and the story/problem scope versus the level's expected scope.

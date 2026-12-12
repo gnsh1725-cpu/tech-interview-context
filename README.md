@@ -34,7 +34,7 @@ or any assistant that can read a repo and hold a voice conversation.
 | `INTERVIEWER.md` | The master protocol every AI must follow |
 | `companies/` | One file per company: loop, rounds, levels, signals, quirks |
 | `levels.md` | What each level actually demands (scope, ambiguity, autonomy) |
-| `rubrics/` | Scoring rubrics: coding, system design, behavioral |
+| `rubrics/` | Scoring rubrics: coding, system design, behavioral, project deep dive, practical/debugging — each with pacing, question archetypes by level, and a follow-up ladder |
 | `feedback-template.md` | The debrief format |
 | `sessions/` | Your local session notes (gitignored) |
 

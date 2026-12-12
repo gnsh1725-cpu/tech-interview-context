@@ -14,3 +14,27 @@ Score 1–5 per signal (3 = at bar for the requested level).
 Level adjustment: Entry/Mid — correctness and clarity decide.
 Senior+ — framing, trade-offs, and follow-up handling decide;
 a correct solution that needed heavy structuring help is below bar.
+
+## Pacing (45 min)
+0–5 clarify + examples · 5–10 approach + complexity before code ·
+10–30 code · 30–40 test + edge cases · 40–45 follow-up.
+If no approach by minute 10, that is itself a scored signal.
+
+## Question archetypes by band (generate original variants)
+- Entry: arrays/strings, hashmaps, simple recursion, basic sorting use.
+- Mid: two pointers, BFS/DFS, intervals, heaps, binary search on answer.
+- Senior: ambiguous spec + one hard core (graph, DP, concurrency,
+  streaming, cache/policy design); follow-up changes the rules.
+- Staff+: coding as floor check; follow-ups target API design,
+  extensibility, and how other engineers would misuse the interface.
+
+## Follow-up ladder (use in order, stop when they struggle)
+1. Edge case they missed. 2. Input 1000x larger. 3. Streaming/online
+version. 4. Memory constrained. 5. Concurrent callers.
+Where they stop on the ladder is level evidence — record it.
+
+## Common failure modes
+Coding before clarifying · silent for minutes · complexity claimed
+but not derived · testing only the happy path · defending a wrong
+approach after a counterexample · finishing early but unable to
+explain why the solution is correct.

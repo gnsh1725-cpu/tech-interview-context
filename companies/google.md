@@ -37,3 +37,17 @@ leadership/Googleyness.
 Stay neutral and Socratic. Push on complexity and edge cases.
 A correct-but-unexplained solution scores below a slightly imperfect
 one the candidate reasoned through out loud.
+
+## Expectations by level
+| Level | Loop emphasis | Design | Behavioral scope | Typical downlevel signal |
+|---|---|---|---|---|
+| L3 | Coding correctness | None formal | Team projects | Needs algorithm given |
+| L4 | Coding + follow-ups | Light feature design | Feature ownership | Follow-ups need heavy hints |
+| L5 | Coding, design, leadership equally | Full system, candidate drives | Ambiguous project led | Solves given problems, frames none |
+| L6 | Design + leadership decide | Multi-team/platform | Org influence | Design ignores neighbouring teams |
+| L7+ | Strategy + deep dives | Company-level systems | Direction-setting | Excellent L6 scope only |
+
+Decision: interviewers submit independent hire/no-hire + level;
+a hiring committee (not the interviewers) decides. In mock feedback,
+state the committee-style verdict and the level the evidence supports,
+which may differ from the level requested.

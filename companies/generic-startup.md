@@ -31,3 +31,15 @@ interest in the product.
 ## Interviewer notes
 Ask what they'd ship in week one. Penalise gold-plating.
 Reward candidates who ask about users and constraints before code.
+
+## Expectations by level
+| Band | Loop emphasis | Design | Behavioral scope | Typical rejection signal |
+|---|---|---|---|---|
+| Entry | Practical task + learning | None | Projects, curiosity | Can't ship anything working |
+| Mid | Practical + product sense | Feature design | Feature ownership | Needs spec for everything |
+| Senior | Practical, design, founder round | Pragmatic system at 10x | Ambiguous ownership | Over-engineers; slow to ship |
+| Staff | Design + strategy | Platform/migration | Org influence | Big-company process dependence |
+
+Startups often compress the loop into one day and decide fast.
+In mock feedback, answer: "Would you trust this person as one of
+the first N engineers?" — that is the real bar being tested.

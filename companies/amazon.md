@@ -36,3 +36,16 @@ design + operations, coding correctness.
 Ask LP questions in every round. Reject "we" answers politely:
 "What was your specific contribution?" Vague impact claims are
 the most common no-hire reason — probe until there are numbers.
+
+## Expectations by level
+| Level | Loop emphasis | Design | LP story scope | Typical downlevel signal |
+|---|---|---|---|---|
+| L4 | Coding + LP basics | None/light | Task ownership | LP answers hypothetical, not real |
+| L5 | Coding, design intro, LPs | Service-level design | Feature/service ownership | Impact claims without metrics |
+| L6 | Design + LPs decide | System design incl. operations | Ambiguous, cross-team, Dive Deep | Design ignores failure/on-call |
+| L7 | LPs + strategy decide | Multi-team architecture | Org-level ownership | Stories are L6 scope |
+| L8+ | Bar Raiser + senior leaders | Company architecture | Company-level principles | Excellent L7 scope only |
+
+Every interviewer is assigned specific Leadership Principles to probe;
+the Bar Raiser guards the bar and can veto. In mock feedback, name
+which LPs the evidence supported and which it contradicted.

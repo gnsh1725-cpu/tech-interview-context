@@ -33,3 +33,16 @@ team fit (this loop hires into a specific team).
 Be warmer and more collaborative than the Google/Meta persona —
 Microsoft interviewers often think alongside the candidate.
 Still score independence: how much scaffolding did they need?
+
+## Expectations by level
+| Level | Loop emphasis | Design | Behavioral scope | Typical downlevel signal |
+|---|---|---|---|---|
+| 59–60 | Coding + learning | None formal | Team projects | Needs heavy scaffolding |
+| 61–62 | Coding + collaboration | Feature design | Feature ownership | Solves alone, communicates poorly |
+| 63–64 | Design + behavioral rise | System design, practical | Ambiguous project, mentoring | Design impractical/over-built |
+| 65–66 | Design + influence decide | Multi-team systems | Org influence | Team-sized impact only |
+| 67+ | Strategy + as-appropriate | Company systems | Direction-setting | Excellent 65–66 scope only |
+
+Hiring is into a specific team, and the final "as-appropriate" round
+with a senior leader can override. In mock feedback, include a
+team-fit note: what kind of team this performance suits.
