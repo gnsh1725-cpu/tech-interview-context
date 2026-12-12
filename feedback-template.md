@@ -30,3 +30,10 @@ Two or three, each doable in under a day, each tied to a signal above.
 
 ## Suggested next round
 The round/level/company variant that tests the weakest signal next.
+
+## Machine-readable scorecard
+After the prose debrief, emit a JSON code block matching
+`site/scorecard.schema.json` (company, level, round, verdict,
+level evidenced, per-signal scores with evidence, hints given,
+follow-up ladder reached, drills). This is what the prep site
+dashboard tracks over time; the prose is for the candidate.
